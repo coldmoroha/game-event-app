@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ゲームイベントまとめ｜ブルアカ・原神・ゼンゼロ・スタレのオフラインイベント</title>
+  <meta name="description" content="ブルーアーカイブ・原神・ゼンレスゾーンゼロ・崩壊：スターレイルのオフラインイベントを、日時と場所でまとめた非公式ファンサイトです。">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <p class="site-kicker">非公式ファンサイト</p>
+      <h1>ゲームイベントまとめ</h1>
+      <p class="site-lead">ブルアカ・原神・ゼンゼロ・スタレのオフラインイベントを、日時と場所でひと目で確認。</p>
+      <p class="updated" id="updatedAt"></p>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="controls" aria-label="絞り込み">
+      <div class="filter-row" id="gameFilters" role="group" aria-label="ゲームで絞り込む"></div>
+      <div class="filter-row" id="statusFilters" role="group" aria-label="状態で絞り込む">
+        <button type="button" class="chip is-active" data-status="all">すべて</button>
+        <button type="button" class="chip" data-status="ongoing">開催中</button>
+        <button type="button" class="chip" data-status="upcoming">開催予定</button>
+        <button type="button" class="chip" data-status="saved">保存済み <span id="savedCount"></span></button>
+      </div>
+      <label class="search-box">
+        <span class="visually-hidden">キーワード検索</span>
+        <input type="search" id="searchInput" placeholder="イベント名・場所・エリアで検索">
+      </label>
+    </section>
+
+    <section aria-label="イベント一覧">
+      <h2 class="section-title">イベント一覧</h2>
+      <p class="result-count" id="resultCount"></p>
+      <div class="event-list" id="eventList"></div>
+      <p class="empty" id="emptyMessage" hidden>条件に合うイベントがありません。</p>
+    </section>
+
+    <section class="calendar-section" aria-label="月カレンダー">
+      <div class="calendar-head">
+        <h2 class="section-title">月カレンダー</h2>
+        <div class="calendar-nav">
+          <button type="button" id="prevMonth" aria-label="前の月">‹</button>
+          <strong id="calendarTitle"></strong>
+          <button type="button" id="nextMonth" aria-label="次の月">›</button>
+        </div>
+      </div>
+      <div class="calendar" id="calendar"></div>
+      <div class="calendar-detail" id="calendarDetail"></div>
+    </section>
+
+    <section class="notice" aria-label="注意事項">
+      <h2>ご利用にあたって</h2>
+      <ul>
+        <li>本サイトは非公式ファンサイトです。各ゲームの運営会社・権利者とは関係ありません。</li>
+        <li>公式画像・ロゴは使用していません。情報源リンクは公式サイト／公式Xのみを掲載しています。</li>
+        <li>開催期間・場所・内容は変更される場合があります。お出かけ前に必ず公式情報をご確認ください。</li>
+        <li>「行きたい」保存はこのブラウザの localStorage にのみ保存され、外部には送信されません。</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>ゲームイベントまとめ（非公式ファンサイト）</p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
